@@ -1,0 +1,677 @@
+-- 🌈 RAINBOW PLAYER + MUSIC
+-- LocalScript | Mobile Friendly
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local SoundService = game:GetService("SoundService")
+
+local Player = Players.LocalPlayer
+local PlayerGui = Player:WaitForChild("PlayerGui")
+
+local Old = PlayerGui:FindFirstChild("RainbowPlayerGUI")
+if Old then
+	Old:Destroy()
+end
+
+--==================================================
+-- SETTINGS
+--==================================================
+
+local RainbowSpeed = 1
+local BodyEnabled = true
+local AuraEnabled = true
+local ScreenEnabled = true
+
+local Hue = 0
+
+--==================================================
+-- MUSIC
+--==================================================
+
+local Music = SoundService:FindFirstChild("RainbowMusic")
+
+if Music then
+	Music:Stop()
+	Music:Destroy()
+end
+
+Music = Instance.new("Sound")
+Music.Name = "RainbowMusic"
+Music.SoundId = "rbxassetid://134763052215450"
+Music.Volume = 1
+Music.Looped = true
+Music.Parent = SoundService
+
+local MusicPlaying = false
+
+--==================================================
+-- GUI
+--==================================================
+
+local GUI = Instance.new("ScreenGui")
+GUI.Name = "RainbowPlayerGUI"
+GUI.ResetOnSpawn = false
+GUI.IgnoreGuiInset = true
+GUI.Parent = PlayerGui
+
+--==================================================
+-- OPEN BUTTON
+--==================================================
+
+local OpenButton = Instance.new("TextButton")
+OpenButton.Name = "OpenButton"
+OpenButton.Size = UDim2.new(0,58,0,58)
+OpenButton.Position = UDim2.new(0,15,0.5,-29)
+OpenButton.BackgroundColor3 = Color3.fromRGB(255,0,0)
+OpenButton.Text = "🌈"
+OpenButton.TextScaled = true
+OpenButton.Font = Enum.Font.GothamBold
+OpenButton.TextColor3 = Color3.new(1,1,1)
+OpenButton.ZIndex = 100
+OpenButton.Parent = GUI
+
+local OpenCorner = Instance.new("UICorner")
+OpenCorner.CornerRadius = UDim.new(1,0)
+OpenCorner.Parent = OpenButton
+
+local OpenStroke = Instance.new("UIStroke")
+OpenStroke.Thickness = 3
+OpenStroke.Parent = OpenButton
+
+--==================================================
+-- MAIN
+--==================================================
+
+local Main = Instance.new("Frame")
+Main.Name = "Main"
+Main.Size = UDim2.new(0,300,0,440)
+Main.Position = UDim2.new(0.5,-150,0.5,-220)
+Main.BackgroundColor3 = Color3.fromRGB(15,15,20)
+Main.BackgroundTransparency = 0.04
+Main.Visible = true
+Main.ZIndex = 50
+Main.Parent = GUI
+
+local MainCorner = Instance.new("UICorner")
+MainCorner.CornerRadius = UDim.new(0,18)
+MainCorner.Parent = Main
+
+local MainStroke = Instance.new("UIStroke")
+MainStroke.Thickness = 3
+MainStroke.Parent = Main
+
+--==================================================
+-- TITLE
+--==================================================
+
+local Title = Instance.new("TextLabel")
+Title.Size = UDim2.new(1,-60,0,55)
+Title.Position = UDim2.new(0,15,0,5)
+Title.BackgroundTransparency = 1
+Title.Text = "🌈 RAINBOW PLAYER"
+Title.TextScaled = true
+Title.Font = Enum.Font.GothamBold
+Title.TextColor3 = Color3.new(1,1,1)
+Title.ZIndex = 51
+Title.Parent = Main
+
+--==================================================
+-- CLOSE
+--==================================================
+
+local Close = Instance.new("TextButton")
+Close.Size = UDim2.new(0,40,0,40)
+Close.Position = UDim2.new(1,-48,0,10)
+Close.BackgroundColor3 = Color3.fromRGB(255,50,50)
+Close.Text = "×"
+Close.TextScaled = true
+Close.Font = Enum.Font.GothamBold
+Close.TextColor3 = Color3.new(1,1,1)
+Close.ZIndex = 52
+Close.Parent = Main
+
+local CloseCorner = Instance.new("UICorner")
+CloseCorner.CornerRadius = UDim.new(1,0)
+CloseCorner.Parent = Close
+
+--==================================================
+-- BUTTON FUNCTION
+--==================================================
+
+local function MakeButton(Text, Y)
+
+	local Button = Instance.new("TextButton")
+
+	Button.Size = UDim2.new(1,-30,0,45)
+	Button.Position = UDim2.new(0,15,0,Y)
+
+	Button.BackgroundColor3 = Color3.fromRGB(42,42,50)
+	Button.Text = Text
+	Button.TextScaled = true
+	Button.Font = Enum.Font.GothamBold
+	Button.TextColor3 = Color3.new(1,1,1)
+
+	Button.ZIndex = 51
+	Button.Parent = Main
+
+	local Corner = Instance.new("UICorner")
+	Corner.CornerRadius = UDim.new(0,12)
+	Corner.Parent = Button
+
+	return Button
+end
+
+--==================================================
+-- RAINBOW BUTTONS
+--==================================================
+
+local BodyButton = MakeButton("🌈 الجسم: ON",70)
+local AuraButton = MakeButton("✨ الهالة: ON",125)
+local ScreenButton = MakeButton("🖥️ الشاشة: ON",180)
+
+--==================================================
+-- MUSIC BUTTON
+--==================================================
+
+local MusicButton = MakeButton("🎵 تشغيل الأغنية",235)
+
+--==================================================
+-- SPEED
+--==================================================
+
+local SpeedLabel = Instance.new("TextLabel")
+
+SpeedLabel.Size = UDim2.new(1,-30,0,35)
+SpeedLabel.Position = UDim2.new(0,15,0,290)
+
+SpeedLabel.BackgroundTransparency = 1
+SpeedLabel.Text = "سرعة التلوين: 1"
+
+SpeedLabel.TextScaled = true
+SpeedLabel.Font = Enum.Font.GothamBold
+SpeedLabel.TextColor3 = Color3.new(1,1,1)
+
+SpeedLabel.ZIndex = 51
+SpeedLabel.Parent = Main
+
+local Minus = MakeButton("−",330)
+Minus.Size = UDim2.new(0.44,0,0,45)
+
+local Plus = MakeButton("+",330)
+Plus.Size = UDim2.new(0.44,0,0,45)
+Plus.Position = UDim2.new(0.54,0,0,330)
+
+--==================================================
+-- DRAG MAIN
+--==================================================
+
+local Dragging = false
+local DragStart
+local StartPosition
+
+Title.InputBegan:Connect(function(Input)
+
+	if Input.UserInputType == Enum.UserInputType.MouseButton1
+	or Input.UserInputType == Enum.UserInputType.Touch then
+
+		Dragging = true
+		DragStart = Input.Position
+		StartPosition = Main.Position
+
+		Input.Changed:Connect(function()
+
+			if Input.UserInputState == Enum.UserInputState.End then
+				Dragging = false
+			end
+
+		end)
+
+	end
+
+end)
+
+Title.InputChanged:Connect(function(Input)
+
+	if Input.UserInputType == Enum.UserInputType.MouseMovement
+	or Input.UserInputType == Enum.UserInputType.Touch then
+
+		local Connection
+
+		Connection = RunService.RenderStepped:Connect(function()
+
+			if not Dragging then
+				Connection:Disconnect()
+				return
+			end
+
+			local Delta = Input.Position - DragStart
+
+			Main.Position = UDim2.new(
+				StartPosition.X.Scale,
+				StartPosition.X.Offset + Delta.X,
+				StartPosition.Y.Scale,
+				StartPosition.Y.Offset + Delta.Y
+			)
+
+		end)
+
+	end
+
+end)
+
+--==================================================
+-- DRAG OPEN BUTTON
+--==================================================
+
+local DraggingOpen = false
+local DragStartOpen
+local StartOpenPosition
+
+OpenButton.InputBegan:Connect(function(Input)
+
+	if Input.UserInputType == Enum.UserInputType.MouseButton1
+	or Input.UserInputType == Enum.UserInputType.Touch then
+
+		DraggingOpen = true
+		DragStartOpen = Input.Position
+		StartOpenPosition = OpenButton.Position
+
+		Input.Changed:Connect(function()
+
+			if Input.UserInputState == Enum.UserInputState.End then
+				DraggingOpen = false
+			end
+
+		end)
+
+	end
+
+end)
+
+OpenButton.InputChanged:Connect(function(Input)
+
+	if Input.UserInputType == Enum.UserInputType.MouseMovement
+	or Input.UserInputType == Enum.UserInputType.Touch then
+
+		local Connection
+
+		Connection = RunService.RenderStepped:Connect(function()
+
+			if not DraggingOpen then
+				Connection:Disconnect()
+				return
+			end
+
+			local Delta = Input.Position - DragStartOpen
+
+			OpenButton.Position = UDim2.new(
+				StartOpenPosition.X.Scale,
+				StartOpenPosition.X.Offset + Delta.X,
+				StartOpenPosition.Y.Scale,
+				StartOpenPosition.Y.Offset + Delta.Y
+			)
+
+		end)
+
+	end
+
+end)
+
+--==================================================
+-- RAINBOW
+--==================================================
+
+local function RainbowColor()
+
+	return Color3.fromHSV(Hue,1,1)
+
+end
+
+--==================================================
+-- REMOVE CLOTHES + ACCESSORIES
+--==================================================
+
+local function RemoveClothes()
+
+	local Character = Player.Character
+
+	if not Character then
+		return
+	end
+
+	for _,Object in ipairs(Character:GetChildren()) do
+
+		if Object:IsA("Accessory")
+		or Object:IsA("Shirt")
+		or Object:IsA("Pants")
+		or Object:IsA("ShirtGraphic") then
+
+			Object:Destroy()
+
+		end
+
+	end
+
+	local BodyColors = Character:FindFirstChildOfClass("BodyColors")
+
+	if BodyColors then
+		BodyColors:Destroy()
+	end
+
+end
+
+--==================================================
+-- COLOR BODY
+--==================================================
+
+local function ColorBody()
+
+	local Character = Player.Character
+
+	if not Character then
+		return
+	end
+
+	RemoveClothes()
+
+	local Color = RainbowColor()
+
+	for _,Object in ipairs(Character:GetDescendants()) do
+
+		if Object:IsA("BasePart") then
+
+			if Object.Name ~= "HumanoidRootPart" then
+				Object.Color = Color
+			end
+
+		elseif Object:IsA("Decal") then
+
+			Object.Transparency = 1
+
+		elseif Object:IsA("Texture") then
+
+			Object.Transparency = 1
+
+		elseif Object:IsA("ParticleEmitter") then
+
+			Object.Color = ColorSequence.new(Color)
+
+		end
+
+	end
+
+end
+
+--==================================================
+-- AURA
+--==================================================
+
+local Aura
+
+local function CreateAura()
+
+	local Character = Player.Character
+
+	if not Character then
+		return
+	end
+
+	if Aura then
+		Aura:Destroy()
+	end
+
+	Aura = Instance.new("Highlight")
+
+	Aura.Name = "RainbowAura"
+
+	Aura.FillTransparency = 1
+	Aura.OutlineTransparency = 0
+
+	Aura.OutlineColor = RainbowColor()
+
+	Aura.DepthMode =
+		Enum.HighlightDepthMode.AlwaysOnTop
+
+	Aura.Parent = Character
+
+end
+
+local function RemoveAura()
+
+	if Aura then
+		Aura:Destroy()
+		Aura = nil
+	end
+
+end
+
+--==================================================
+-- DEEP SCREEN
+--==================================================
+
+local Screen = Instance.new("Frame")
+
+Screen.Name = "DeepRainbowScreen"
+
+Screen.Size = UDim2.new(1,0,1,0)
+
+Screen.BackgroundColor3 =
+	Color3.fromRGB(255,0,0)
+
+Screen.BackgroundTransparency = 0.84
+
+Screen.BorderSizePixel = 0
+Screen.ZIndex = 1
+Screen.Parent = GUI
+
+local ScreenGlow = Instance.new("Frame")
+
+ScreenGlow.Name = "RainbowGlow"
+
+ScreenGlow.Size = UDim2.new(1,0,1,0)
+
+ScreenGlow.BackgroundColor3 =
+	Color3.fromRGB(255,0,0)
+
+ScreenGlow.BackgroundTransparency = 0.92
+
+ScreenGlow.BorderSizePixel = 0
+ScreenGlow.ZIndex = 2
+ScreenGlow.Parent = GUI
+
+--==================================================
+-- BODY BUTTON
+--==================================================
+
+BodyButton.MouseButton1Click:Connect(function()
+
+	BodyEnabled = not BodyEnabled
+
+	if BodyEnabled then
+		BodyButton.Text = "🌈 الجسم: ON"
+	else
+		BodyButton.Text = "🌈 الجسم: OFF"
+	end
+
+end)
+
+--==================================================
+-- AURA BUTTON
+--==================================================
+
+AuraButton.MouseButton1Click:Connect(function()
+
+	AuraEnabled = not AuraEnabled
+
+	if AuraEnabled then
+
+		AuraButton.Text = "✨ الهالة: ON"
+
+		CreateAura()
+
+	else
+
+		AuraButton.Text = "✨ الهالة: OFF"
+
+		RemoveAura()
+
+	end
+
+end)
+
+--==================================================
+-- SCREEN BUTTON
+--==================================================
+
+ScreenButton.MouseButton1Click:Connect(function()
+
+	ScreenEnabled = not ScreenEnabled
+
+	if ScreenEnabled then
+
+		ScreenButton.Text = "🖥️ الشاشة: ON"
+
+		Screen.Visible = true
+		ScreenGlow.Visible = true
+
+	else
+
+		ScreenButton.Text = "🖥️ الشاشة: OFF"
+
+		Screen.Visible = false
+		ScreenGlow.Visible = false
+
+	end
+
+end)
+
+--==================================================
+-- MUSIC BUTTON
+--==================================================
+
+MusicButton.MouseButton1Click:Connect(function()
+
+	if MusicPlaying then
+
+		Music:Stop()
+		MusicPlaying = false
+
+		MusicButton.Text = "🎵 تشغيل الأغنية"
+
+	else
+
+		Music:Play()
+		MusicPlaying = true
+
+		MusicButton.Text = "⏹️ إيقاف الأغنية"
+
+	end
+
+end)
+
+--==================================================
+-- SPEED
+--==================================================
+
+Plus.MouseButton1Click:Connect(function()
+
+	RainbowSpeed = math.clamp(
+		RainbowSpeed + 1,
+		1,
+		20
+	)
+
+	SpeedLabel.Text =
+		"سرعة التلوين: "..RainbowSpeed
+
+end)
+
+Minus.MouseButton1Click:Connect(function()
+
+	RainbowSpeed = math.clamp(
+		RainbowSpeed - 1,
+		1,
+		20
+	)
+
+	SpeedLabel.Text =
+		"سرعة التلوين: "..RainbowSpeed
+
+end)
+
+--==================================================
+-- OPEN / CLOSE
+--==================================================
+
+Close.MouseButton1Click:Connect(function()
+
+	Main.Visible = false
+
+end)
+
+OpenButton.MouseButton1Click:Connect(function()
+
+	Main.Visible = not Main.Visible
+
+end)
+
+--==================================================
+-- RESPAWN
+--==================================================
+
+Player.CharacterAdded:Connect(function()
+
+	task.wait(1)
+
+	RemoveClothes()
+
+	if AuraEnabled then
+		CreateAura()
+	end
+
+end)
+
+--==================================================
+-- START
+--==================================================
+
+task.wait(1)
+
+RemoveClothes()
+CreateAura()
+
+--==================================================
+-- MAIN LOOP
+--==================================================
+
+RunService.RenderStepped:Connect(function(DeltaTime)
+
+	Hue =
+		(Hue + DeltaTime * 0.12 * RainbowSpeed) % 1
+
+	local Color = RainbowColor()
+
+	-- زر الفتح
+	OpenButton.BackgroundColor3 = Color
+	OpenStroke.Color = Color
+
+	-- إطار القائمة
+	MainStroke.Color = Color
+
+	-- الهالة
+	if Aura and AuraEnabled then
+		Aura.OutlineColor = Color
+	end
+
+	-- الجسم
+	if BodyEnabled then
+		ColorBody()
+	end
+
+	-- الشاشة
+	if ScreenEnabled then
+		Screen.BackgroundColor3 = Color
+		ScreenGlow.BackgroundColor3 = Color
+	end
+
+end)
