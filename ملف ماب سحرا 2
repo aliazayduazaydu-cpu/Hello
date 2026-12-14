@@ -1,0 +1,802 @@
+remote 
+
+
+
+Players.bonsay9798.Backpack.["Snow Staff"].Remotes.ClientControl
+Players.bonsay9798.Backpack.["Snow Staff"].Remotes.ServerControl
+ReplicatedStorage.Events.UI.ToggleSpectateButton
+ReplicatedStorage.Events.UI.HideGameStatus
+ReplicatedStorage.Events.UI.SetPowerLabel
+ReplicatedStorage.Events.UI.PickGod
+ReplicatedStorage.Events.UI.UpdateGodChance
+ReplicatedStorage.Events.UI.ShowGodStats
+ReplicatedStorage.Events.UI.HideGodStats
+ReplicatedStorage.Events.UI.ToggleHealthBar
+ReplicatedStorage.Events.UI.HitDamage
+ReplicatedStorage.Events.UI.FirstRoundPrize
+ReplicatedStorage.Events.UI.TweenCoins
+ReplicatedStorage.Events.UI.GetVersion
+ReplicatedStorage.Events.UI.BuySkillPack
+ReplicatedStorage.Events.UI.LuckyDrawResult
+ReplicatedStorage.Events.UI.StarterPackPurchased
+ReplicatedStorage.Events.UI.Notify
+ReplicatedStorage.Events.UI.SplashScreenLoad
+ReplicatedStorage.Events.UI.PlayClicked
+ReplicatedStorage.Events.UI.SpinTheWheel
+ReplicatedStorage.Events.UI.RefreshPowers
+ReplicatedStorage.Events.UI.InitScoreboard
+ReplicatedStorage.Events.UI.SetNotifyCounter
+ReplicatedStorage.Events.UI.SetSkillQuantities
+ReplicatedStorage.Events.UI.GetGodSkins
+ReplicatedStorage.Events.UI.UpdateLeaderboards
+ReplicatedStorage.Events.UI.ToggleBoomboxButton
+ReplicatedStorage.Events.UI.SpinWheelTimer
+ReplicatedStorage.Events.UI.ShowTeamTip
+ReplicatedStorage.Events.UI.VoteForMode
+ReplicatedStorage.Events.UI.ServerMessage
+ReplicatedStorage.Events.UI.EndSpectate
+ReplicatedStorage.Events.UI.DeathNotify
+ReplicatedStorage.Events.UI.ChangeGameStatusText
+ReplicatedStorage.Events.UI.UpdateVotes
+ReplicatedStorage.Events.UI.StartModeVote
+ReplicatedStorage.Events.UI.RefundedCoins
+ReplicatedStorage.Events.UI.ShowText
+ReplicatedStorage.Events.UI.FinishVoting
+ReplicatedStorage.Events.UI.KeepSkinHead
+ReplicatedStorage.Events.UI.GetSkillQuantity
+ReplicatedStorage.Events.UI.DamageIndicator
+ReplicatedStorage.Events.UI.ClaimFreeGift
+ReplicatedStorage.Events.UI.GetFreeGifts
+ReplicatedStorage.Events.UI.Countdown
+ReplicatedStorage.Events.UI.GetLeaderboards
+ReplicatedStorage.Events.UI.EquipGodSkin
+ReplicatedStorage.Events.UI.BuyGodSkin
+ReplicatedStorage.Events.UI.GiftNotify
+ReplicatedStorage.Events.UI.SetMapVote
+ReplicatedStorage.Events.UI.Eliminated
+ReplicatedStorage.Events.UI.ShowStarterPack
+ReplicatedStorage.Events.UI.TweenDiamonds
+ReplicatedStorage.Events.UI.GetGodChance
+ReplicatedStorage.Events.UI.BuyLimitedPower
+ReplicatedStorage.Events.Data.GetPowers
+ReplicatedStorage.Events.Data.SaveLayoutOrder
+ReplicatedStorage.Events.Data.GetVehicles
+ReplicatedStorage.Events.Data.SetVolume
+ReplicatedStorage.Events.Data.GetLastSpin
+ReplicatedStorage.Events.Data.GetNextFreeWheelSpin
+ReplicatedStorage.Events.Data.GetSkills
+ReplicatedStorage.Events.Data.GetPacks
+ReplicatedStorage.Events.SpinTheWheel.Spin
+ReplicatedStorage.Events.SpinTheWheel.GetSpins
+ReplicatedStorage.Events.SpinTheWheel.GetPrizes
+ReplicatedStorage.Events.MeteorShower
+ReplicatedStorage.Events.Thunderstorm
+ReplicatedStorage.Events.MeteorStaffAim
+ReplicatedStorage.Events.Tutorial.Start
+ReplicatedStorage.Events.TycoonSelection.Start
+ReplicatedStorage.Events.TycoonSelection.Claimed
+ReplicatedStorage.Events.TycoonSelection.Claim
+ReplicatedStorage.Events.TycoonSelection.GetSlots
+Lighting.Potions.["Grow Potion"].ServerControl
+Lighting.Potions.["Grow Potion"].ClientControl
+Lighting.Potions.["Shrink Potion"].ServerControl
+Lighting.Potions.["Shrink Potion"].ClientControl
+Lighting.Potions.["Fire Potion"].RemoteFunction
+Lighting.Tools.["Snow Staff"].Remotes.ServerControl
+Lighting.Tools.["Snow Staff"].Remotes.ClientControl
+Lighting.Tools.["Lightning Staff"].Remotes.ServerControl
+Lighting.Tools.["Lightning Staff"].Remotes.ClientControl
+Players.hdhjjlawe.Backpack.Wand.Fire
+
+touch fire 
+
+
+
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.AcidRain.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.Inferno.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.Meteors.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.AutoCollectCash.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.Blizzard.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.DarkWizard.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.Thunderstorm.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.Leech.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.Aqua.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.LightWizard.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.Giver.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.Collector.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.Collector2.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.Giver2.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Walls 6  - $3000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Walls 7  - $4000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Walls 8  - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Second Floor - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Conveyor - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Wizard Hat Maker - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Double Potion Maker - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Double Broom Maker - $1000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Potion Maker - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Potion Maker - $100"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Walls 3  - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Wall 1 - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Potion Maker - $0"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Walls 5  - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Gatehouse - $1000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Walls 4  - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Walls 2  - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Broom Maker - $1000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Wizard Hat Maker - $9000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Wizard Hat Maker - $7000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Broom Maker - $3000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Broom Maker - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Double Maker - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Double Maker - $15000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Double Maker - $18000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Double Maker - $20000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Mega Maker - $25000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Mega Maker - $30000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Giant Maker - $50000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Giant Maker - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Mega Maker - $50000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Roof  - $25000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Gate.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Gate.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Lightning Broom - $20000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Fire Broom - $12500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Wind Broom - $7500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Broom - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Ice Staff - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Lightning Staff - $50000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Korblox Staff - $25000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Vine Staff - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Meteor Staff - $6000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Snow Staff - $4000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Wind Staff - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Conveyor 2 - $0"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Magic Dropper - $20000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Magic Dropper - $15000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Magic Dropper - $7500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Magic Dropper - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Hat Transformer - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Hat Transformer - $15000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Upgrade Conveyor Walls - $4000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Upgrade Conveyor Walls - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Potion Generator - $50000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Hat Transformer - $35000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Magic Dropper - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Magic Dropper - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Upgrade Main Conveyor - $2500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Upgrade Wizard Hat Conveyor - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Upgrade Broom Conveyor - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Upgrade Conveyor Walls - $250"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Conveyor Walls - $10"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Wizard Hat Transformer - $10,000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Broom Transformer - $2500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Duplicator - $100"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Upgrade Conveyor - $100"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Potion Mine - $0"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Buttons.["Buy Potion Transformer - $250"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.DarkWizard.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.Aqua.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.AutoCollectCash.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.LightWizard.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.Leech.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.Meteors.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.Blizzard.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.AcidRain.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.Inferno.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.Thunderstorm.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.Giver2.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.Collector.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.Giver.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.Collector2.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Gate.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Upgrade Conveyor Walls - $4000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Hat Transformer - $15000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Hat Transformer - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Magic Dropper - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Magic Dropper - $7500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Magic Dropper - $15000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Magic Dropper - $20000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Conveyor 2 - $0"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Wind Staff - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Snow Staff - $4000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Meteor Staff - $6000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Vine Staff - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Korblox Staff - $25000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Lightning Staff - $50000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Ice Staff - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Broom - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Wind Broom - $7500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Fire Broom - $12500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Lightning Broom - $20000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Upgrade Conveyor Walls - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Potion Generator - $50000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Hat Transformer - $35000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Potion Transformer - $250"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Potion Mine - $0"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Upgrade Conveyor - $100"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Duplicator - $100"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Broom Transformer - $2500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Wizard Hat Transformer - $10,000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Conveyor Walls - $10"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Upgrade Conveyor Walls - $250"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Upgrade Broom Conveyor - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Upgrade Wizard Hat Conveyor - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Upgrade Main Conveyor - $2500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Magic Dropper - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Buttons.["Buy Magic Dropper - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Roof  - $25000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Mega Maker - $50000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Giant Maker - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Giant Maker - $50000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Mega Maker - $30000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Mega Maker - $25000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Double Maker - $20000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Double Maker - $18000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Double Maker - $15000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Double Maker - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Conveyor - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Second Floor - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Walls 8  - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Walls 7  - $4000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Walls 6  - $3000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Walls 5  - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Gatehouse - $1000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Walls 4  - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Walls 2  - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Broom Maker - $1000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Wizard Hat Maker - $9000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Wizard Hat Maker - $7000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Broom Maker - $3000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Broom Maker - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Wizard Hat Maker - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Double Potion Maker - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Double Broom Maker - $1000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Potion Maker - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Potion Maker - $100"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Walls 3  - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Wall 1 - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Potion Maker - $0"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Gate.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Gate.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Lightning Broom - $20000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Fire Broom - $12500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Wind Broom - $7500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Broom - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Ice Staff - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Lightning Staff - $50000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Korblox Staff - $25000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Vine Staff - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Meteor Staff - $6000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Snow Staff - $4000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Wind Staff - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Conveyor 2 - $0"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Magic Dropper - $20000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Magic Dropper - $15000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Magic Dropper - $7500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Magic Dropper - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Hat Transformer - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Hat Transformer - $15000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Upgrade Conveyor Walls - $4000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Upgrade Conveyor Walls - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Potion Generator - $50000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Hat Transformer - $35000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Magic Dropper - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Magic Dropper - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Upgrade Main Conveyor - $2500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Upgrade Wizard Hat Conveyor - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Upgrade Broom Conveyor - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Upgrade Conveyor Walls - $250"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Conveyor Walls - $10"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Wizard Hat Transformer - $10,000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Broom Transformer - $2500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Duplicator - $100"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Upgrade Conveyor - $100"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Potion Mine - $0"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Potion Transformer - $250"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.PurchasedObjects.Upgrader2.Upgrade.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.PurchasedObjects.Upgrader1.Upgrade.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.PurchasedObjects.Upgrader3.Upgrade.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.PurchasedObjects.["Ice Staff"].TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.PurchasedObjects.["Wind Staff"].TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.PurchasedObjects.["Snow Staff"].TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.PurchasedObjects.["Vine Staff"].TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.PurchasedObjects.["Meteor Staff"].TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.PurchasedObjects.["Korblox Staff"].TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.DarkWizard.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.Thunderstorm.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.Leech.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.Aqua.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.Blizzard.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.AcidRain.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.Inferno.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.Meteors.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.LightWizard.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.AutoCollectCash.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.Giver.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.Collector2.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.Giver2.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.Collector.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Gate.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Potion Maker - $0"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Wall 1 - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Walls 3  - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Potion Maker - $100"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Potion Maker - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Double Broom Maker - $1000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Double Potion Maker - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Wizard Hat Maker - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Broom Maker - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Broom Maker - $3000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Wizard Hat Maker - $7000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Wizard Hat Maker - $9000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Broom Maker - $1000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Walls 2  - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Walls 4  - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Gatehouse - $1000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Walls 5  - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Walls 6  - $3000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Walls 7  - $4000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Walls 8  - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Second Floor - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Conveyor - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Double Maker - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Double Maker - $15000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Double Maker - $18000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Double Maker - $20000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Mega Maker - $25000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Mega Maker - $30000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Giant Maker - $50000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Giant Maker - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Mega Maker - $50000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Buttons.["Buy Roof  - $25000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Potion Transformer - $250"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Potion Mine - $0"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Upgrade Conveyor - $100"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Duplicator - $100"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Broom Transformer - $2500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Wizard Hat Transformer - $10,000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Conveyor Walls - $10"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Upgrade Conveyor Walls - $250"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Upgrade Broom Conveyor - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Upgrade Wizard Hat Conveyor - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Upgrade Main Conveyor - $2500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Magic Dropper - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Magic Dropper - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Hat Transformer - $35000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Potion Generator - $50000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Upgrade Conveyor Walls - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Upgrade Conveyor Walls - $4000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Hat Transformer - $15000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Hat Transformer - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Magic Dropper - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Magic Dropper - $7500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Magic Dropper - $15000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Buy Magic Dropper - $20000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Conveyor 2 - $0"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Wind Staff - $500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Snow Staff - $4000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Meteor Staff - $6000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Vine Staff - $10000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Korblox Staff - $25000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Lightning Staff - $50000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Ice Staff - $2000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Broom - $5000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Wind Broom - $7500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Fire Broom - $12500"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Buttons.["Lightning Broom - $20000"].Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Gate.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.Leech.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.Aqua.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.LightWizard.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.Thunderstorm.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.DarkWizard.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.AcidRain.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.Inferno.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.Blizzard.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.Meteors.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.AutoCollectCash.Head.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.Collector2.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.Giver2.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.Collector.TouchInterest
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.Giver.TouchInterest
+ReplicatedStorage.Cape.Handle.TouchInterest
+ReplicatedStorage.NinjaHat.Handle.TouchInterest
+
+
+click decetore 
+
+
+
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls2.Wall4.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls2.Wall4.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls2.Wall3.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls2.Wall3.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls1.Wall1.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls1.Wall1.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls1.Wall2.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls1.Wall2.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls4.Wall7.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls4.Wall7.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls4.Wall8.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls4.Wall8.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls6.Walls6.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls6.Walls6.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls6.Walls6.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls6.Walls6.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls5.Walls5.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls5.Walls5.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls5.Walls5.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls5.Walls5.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls8.Walls8.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls8.Walls8.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls8.Walls8.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls8.Walls8.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls3.Wall6.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls3.Wall6.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls3.Wall5.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls3.Wall5.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls7.Walls7.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls7.Walls7.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls7.Walls7.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.PurchasedObjects.Walls7.Walls7.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls4.Wall7.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls4.Wall7.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls4.Wall8.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls4.Wall8.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls1.Wall1.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls1.Wall1.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls1.Wall2.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls1.Wall2.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls3.Wall6.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls3.Wall6.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls3.Wall5.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls3.Wall5.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls2.Wall3.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls2.Wall3.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls2.Wall4.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls2.Wall4.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls8.Walls8.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls8.Walls8.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls8.Walls8.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls8.Walls8.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls7.Walls7.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls7.Walls7.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls7.Walls7.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls7.Walls7.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls5.Walls5.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls5.Walls5.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls5.Walls5.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls5.Walls5.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls6.Walls6.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls6.Walls6.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls6.Walls6.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.PurchasedObjects.Walls6.Walls6.Model.Model.Cannon.Model.Switch.ClickDetector
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Yellow Icons 
+
+
+
+
+icons 
+
+
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.AcidRain.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.Inferno.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.Meteors.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.AutoCollectCash.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.Blizzard.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.DarkWizard.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.Thunderstorm.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.Leech.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.Aqua.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].Essentials.RobuxButtons.LightWizard.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Walls 6  - $3000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Walls 7  - $4000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Walls 8  - $5000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Second Floor - $10000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Conveyor - $5000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Wizard Hat Maker - $5000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Double Potion Maker - $2000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Double Broom Maker - $1000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Potion Maker - $500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Potion Maker - $100"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Walls 3  - $500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Wall 1 - $500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Potion Maker - $0"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Walls 5  - $2000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Gatehouse - $1000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Walls 4  - $500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Walls 2  - $500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Broom Maker - $1000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Wizard Hat Maker - $9000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Wizard Hat Maker - $7000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Broom Maker - $3000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Broom Maker - $2000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Double Maker - $10000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Double Maker - $15000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Double Maker - $18000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Double Maker - $20000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Mega Maker - $25000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Mega Maker - $30000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Giant Maker - $50000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Giant Maker - $10000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Mega Maker - $50000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Buttons.["Buy Roof  - $25000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Gate.Head.FrontView.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.Gate.Head.BackView.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueFirst.CashDisplay.Head.SurfaceGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Gate.Head.FrontView.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Pastel Blue"].BlueSecond.Gate.Head.BackView.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.DarkWizard.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.Aqua.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.AutoCollectCash.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.LightWizard.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.Leech.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.Meteors.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.Blizzard.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.AcidRain.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.Inferno.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium green"].Essentials.RobuxButtons.Thunderstorm.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Gate.Head.BackView.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium green"].GreenSecond.Gate.Head.FrontView.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Roof  - $25000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Mega Maker - $50000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Giant Maker - $10000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Giant Maker - $50000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Mega Maker - $30000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Mega Maker - $25000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Double Maker - $20000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Double Maker - $18000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Double Maker - $15000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Double Maker - $10000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Conveyor - $5000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Second Floor - $10000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Walls 8  - $5000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Walls 7  - $4000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Walls 6  - $3000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Walls 5  - $2000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Gatehouse - $1000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Walls 4  - $500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Walls 2  - $500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Broom Maker - $1000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Wizard Hat Maker - $9000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Wizard Hat Maker - $7000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Broom Maker - $3000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Broom Maker - $2000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Wizard Hat Maker - $5000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Double Potion Maker - $2000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Double Broom Maker - $1000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Potion Maker - $500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Potion Maker - $100"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Walls 3  - $500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Wall 1 - $500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Buttons.["Buy Potion Maker - $0"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Gate.Head.FrontView.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.Gate.Head.BackView.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowFirst.CashDisplay.Head.SurfaceGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.CashDisplay.Head.SurfaceGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Gate.Head.BackView.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Gate.Head.FrontView.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Lightning Broom - $20000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Fire Broom - $12500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Wind Broom - $7500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Broom - $5000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Ice Staff - $2000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Lightning Staff - $50000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Korblox Staff - $25000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Vine Staff - $10000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Meteor Staff - $6000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Snow Staff - $4000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Wind Staff - $500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Conveyor 2 - $0"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Magic Dropper - $20000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Magic Dropper - $15000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Magic Dropper - $7500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Magic Dropper - $5000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Hat Transformer - $10000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Hat Transformer - $15000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Upgrade Conveyor Walls - $4000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Upgrade Conveyor Walls - $2000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Potion Generator - $50000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Hat Transformer - $35000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Magic Dropper - $500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Magic Dropper - $500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Upgrade Main Conveyor - $2500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Upgrade Wizard Hat Conveyor - $2000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Upgrade Broom Conveyor - $500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Upgrade Conveyor Walls - $250"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Conveyor Walls - $10"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Wizard Hat Transformer - $10,000"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Broom Transformer - $2500"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Duplicator - $100"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Upgrade Conveyor - $100"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Potion Mine - $0"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].YellowSecond.Buttons.["Buy Potion Transformer - $250"].BillboardGui.PlayerIcon
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.DarkWizard.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.Thunderstorm.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.Leech.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.Aqua.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.Blizzard.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.AcidRain.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.Inferno.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.Meteors.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.LightWizard.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Cool yellow"].Essentials.RobuxButtons.AutoCollectCash.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Gate.Head.FrontView.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedFirst.Gate.Head.BackView.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Gate.Head.BackView.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium red"].RedSecond.Gate.Head.FrontView.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.Leech.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.Aqua.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.LightWizard.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.Thunderstorm.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.DarkWizard.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.AcidRain.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.Inferno.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.Blizzard.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.Meteors.BillboardGui.ImageLabel
+workspace.["berezaa's Tycoon Kit"].["Medium red"].Essentials.RobuxButtons.AutoCollectCash.BillboardGui.ImageLabel
+ReplicatedStorage.SpinTheWheel.Frame.Wheel
+ReplicatedStorage.SpinTheWheel.Frame.Wheel.Spinner
+ReplicatedStorage.SpinTheWheel.Frame.Wheel.Spinner.Prize5
+ReplicatedStorage.SpinTheWheel.Frame.Wheel.Spinner.Prize2
+ReplicatedStorage.SpinTheWheel.Frame.Wheel.Spinner.Prize3
+ReplicatedStorage.SpinTheWheel.Frame.Wheel.Spinner.Prize4
+ReplicatedStorage.SpinTheWheel.Frame.Wheel.Spinner.Prize1
+ReplicatedStorage.SpinTheWheel.Frame.Wheel.Spinner.Prize6
+ReplicatedStorage.SpinTheWheel.Frame.Wheel.Spinner.Prize7
+ReplicatedStorage.SpinTheWheel.Frame.Wheel.Spinner.Prize8
+ReplicatedStorage.SpinTheWheel.Frame.Wheel.Pin
+ReplicatedStorage.SpinTheWheel.Frame.SpinButton
+ReplicatedStorage.SpinTheWheel.Frame.SpinButton.Frame.ImageLabel
+ReplicatedStorage.SpinTheWheel.Frame.BuySpins10.Frame.ImageLabel
+ReplicatedStorage.SpinTheWheel.Frame.BuySpins100.Frame.ImageLabel
+ReplicatedStorage.SpinTheWheel.Frame.CloseButton
+ReplicatedStorage.SpinTheWheel.Frame.NextSpinFrame.ImageLabel
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["1"].PlayerHeadShot
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["1"].PlayerAvatar
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["1"].PlayerAvatar
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["1"].PlayerAvatar
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["2"].PlayerHeadShot
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["2"].PlayerAvatar
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["2"].PlayerAvatar
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["2"].PlayerAvatar
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["3"].PlayerHeadShot
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["3"].PlayerAvatar
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["3"].PlayerAvatar
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["3"].PlayerAvatar
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["4"].PlayerHeadShot
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["4"].PlayerAvatar
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["4"].PlayerAvatar
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater.["4"].PlayerAvatar
+Players.hdhjjlawe.PlayerGui.ScreenGui.ImageButton
+Players.hdhjjlawe.PlayerGui.Gamepass.ImageButton
+Players.hdhjjlawe.PlayerGui.Gamepass.Shop.Close
+Players.hdhjjlawe.PlayerGui.Gamepass.Shop.Gamepasses.GamepassController.GamepassFrameOld.BuyButton
+Players.hdhjjlawe.PlayerGui.Gamepass.Shop.Gamepasses.GamepassController.GamepassFrameOld.Icon
+Players.hdhjjlawe.PlayerGui.Gamepass.Shop.Gamepasses.GamepassController.GamepassFrame.BuyButton
+Players.hdhjjlawe.PlayerGui.Gamepass.Shop.Gamepasses.GamepassController.GamepassFrame.Icon
+Players.hdhjjlawe.PlayerGui.Gamepass.Shop.Gamepasses.NavButtons.PrevButton
+Players.hdhjjlawe.PlayerGui.Gamepass.Shop.Gamepasses.NavButtons.PrevButton.TextLabel
+Players.hdhjjlawe.PlayerGui.Gamepass.Shop.Gamepasses.NavButtons.NextButton
+Players.hdhjjlawe.PlayerGui.Gamepass.Shop.Gamepasses.NavButtons.NextButton.TextLabel
+Players.hdhjjlawe.PlayerGui.WheelButton.RightFrame.Gift
+Players.hdhjjlawe.PlayerGui.WheelButton.RightFrame.Gift.ImageLabel
+Players.hdhjjlawe.PlayerGui.WheelButton.RightFrame.Frame.Spinner
+Players.hdhjjlawe.PlayerGui.WheelButton.RightFrame.StarterPack
+Players.hdhjjlawe.PlayerGui.WheelButton.RightFrame.StarterPack.ImageLabel
+Players.hdhjjlawe.PlayerGui.Notifications.NotificationHandler.Card.PlayerImage
+Players.hdhjjlawe.PlayerGui.Cash.Frame.TextButton.TextLabel
+Players.hdhjjlawe.PlayerGui.Cash.MainFrame.Close
+Players.hdhjjlawe.PlayerGui.TouchGui.TouchControlFrame.JumpButton
+Players.hdhjjlawe.PlayerGui.TouchGui.TouchControlFrame.DynamicThumbstickFrame.ThumbstickStart
+Players.hdhjjlawe.PlayerGui.TouchGui.TouchControlFrame.DynamicThumbstickFrame.ThumbstickEnd
+Players.hdhjjlawe.PlayerGui.TouchGui.TouchControlFrame.DynamicThumbstickFrame.ThumbstickMiddle
+Players.hdhjjlawe.PlayerGui.TouchGui.TouchControlFrame.DynamicThumbstickFrame.ThumbstickMiddle
+Players.hdhjjlawe.PlayerGui.TouchGui.TouchControlFrame.DynamicThumbstickFrame.ThumbstickMiddle
+Players.hdhjjlawe.PlayerGui.TouchGui.TouchControlFrame.DynamicThumbstickFrame.ThumbstickMiddle
+Players.hdhjjlawe.PlayerGui.TouchGui.TouchControlFrame.DynamicThumbstickFrame.ThumbstickMiddle
+Players.hdhjjlawe.PlayerGui.TouchGui.TouchControlFrame.DynamicThumbstickFrame.ThumbstickMiddle
+Players.hdhjjlawe.PlayerGui.TouchGui.TouchControlFrame.DynamicThumbstickFrame.ThumbstickMiddle
+Players.hdhjjlawe.PlayerGui.TopbarStandardClipped.ClippedContainer.Caption.Box.Hotkeys.Key1
+Players.hdhjjlawe.PlayerGui.TopbarStandardClipped.ClippedContainer.Caption.Caret
+Players.hdhjjlawe.PlayerGui.TopbarStandardClipped.ClippedContainer.Caption.DropShadow
+Players.hdhjjlawe.PlayerGui.TopbarStandard.Holders.Left.Inventory.IconButton.Menu.IconSpot.Contents.IconImage
+Players.hdhjjlawe.PlayerGui.TopbarStandard.Holders.Left.Inventory.IconButton.Menu.IconSpot.Contents.Indicator.IndicatorButton.ImageLabel
+Players.hdhjjlawe.PlayerGui.BackpackGui.Backpack.Hotbar.["1"].SelectionObjectClipper.Selector
+Players.hdhjjlawe.PlayerGui.BackpackGui.Backpack.Hotbar.["1"].Icon
+Players.hdhjjlawe.PlayerGui.BackpackGui.Backpack.Hotbar.["2"].SelectionObjectClipper.Selector
+Players.hdhjjlawe.PlayerGui.BackpackGui.Backpack.Hotbar.["3"].SelectionObjectClipper.Selector
+Players.hdhjjlawe.PlayerGui.BackpackGui.Backpack.Hotbar.["4"].SelectionObjectClipper.Selector
+Players.hdhjjlawe.PlayerGui.BackpackGui.Backpack.Hotbar.["5"].SelectionObjectClipper.Selector
+Players.hdhjjlawe.PlayerGui.BackpackGui.Backpack.Hotbar.["6"].SelectionObjectClipper.Selector
+Players.hdhjjlawe.PlayerGui.BackpackGui.Backpack.Inventory.Search.X.X
+Players.hdhjjlawe.PlayerGui.BackpackGui.Backpack.GamepadHintsFrame.HintFrame.HintImage
+Players.hdhjjlawe.PlayerGui.BackpackGui.Backpack.GamepadHintsFrame.HintFrame.HintImage
+
+
+
+
+
+script 
+
+
+workspace.hdhjjlawe.OnlyOneBroom
+workspace.hdhjjlawe.Animate
+workspace.Hectic_Gamer1234.Animate
+workspace.Hectic_Gamer1234.OnlyOneBroom
+workspace.jdm_sinz.OnlyOneBroom
+workspace.jdm_sinz.Animate
+workspace.Jod_Ygt.Animate
+workspace.Jod_Ygt.OnlyOneBroom
+Players.Jod_Ygt.Backpack.["Wind Staff"].MouseIcon
+Players.Jod_Ygt.Backpack.["Wind Staff"].LocalScript
+["1Rianne1"].OnlyOneBroom
+["1Rianne1"].Animate
+workspace.Hell_Experiment.OnlyOneBroom
+workspace.Hell_Experiment.Animate
+ReplicatedStorage.SpinTheWheel.LocalSpinTheWheel
+StarterPlayer.StarterCharacterScripts.OnlyOneBroom
+StarterPlayer.StarterPlayerScripts.LeaderboardUpdater
+StarterPlayer.StarterPlayerScripts.Satchel
+StarterPlayer.StarterPlayerScripts.LocalScript
+StarterPlayer.StarterPlayerScripts.MusicHandler
+StarterPlayer.StarterPlayerScripts.TutorialGuideClient
+StarterPlayer.StarterPlayerScripts.PlayerScriptsLoader
+StarterPlayer.StarterPlayerScripts.RbxCharacterSounds
+Lighting.Brooms.Broom.LocalScript
+Lighting.Brooms.["Fire Broom"].LocalScript
+Lighting.Brooms.["Lightning Broom"].LocalScript
+Lighting.Brooms.["Wind Broom"].LocalScript
+Lighting.GuiText.Shop.LocalScript
+Lighting.GuiText.Shop.Sub.LocalScript
+Lighting.Tools.["Snow Staff"].["Local Gui"]
+Lighting.Tools.["Snow Staff"].AnimateScript
+Lighting.Tools.["Ice Staff"].LocalScript
+Lighting.Tools.["Ice Staff"].MouseIcon
+Lighting.Tools.["Lightning Staff"].LocalScript
+Lighting.Tools.["Lightning Staff"].MouseIcon
+Lighting.Tools.["Meteor Staff"].ClientAim
+Lighting.Tools.["Wind Staff"].LocalScript
+Lighting.Tools.["Wind Staff"].MouseIcon
+Lighting.Tools.GuiText.Shop.LocalScript
+Lighting.Tools.GuiText.Shop.Sub.LocalScript
+Lighting.Tools.["Korblox Staff"].AnimationScript
+Lighting.Tools.["Korblox Staff"].MouseIcon
+Lighting.Tools.["Vine Staff"].LocalScript
+Lighting.Tools.["Vine Staff"].MouseIcon
+Lighting.Potions.["Subspace Disguise"].MouseIcon
+Lighting.Potions.["Ice Potion"].["Local Gui"]
+Lighting.Potions.["Ice Potion"].SlideScript
+Lighting.Potions.["Chameleon Potion"].["Local Gui"]
+Lighting.Potions.["Chameleon Potion"].ChameleonPotionScript
+Lighting.Potions.["Chameleon Potion"].ChameleonPotionScript.ChangeFormScript
+Lighting.Potions.["Leprechaun Potion"].LocalScript
+Lighting.Potions.["Leprechaun Potion"].MouseIcon
+Lighting.Potions.["Sky Elixir"].FlightControl
+Lighting.Potions.["Sky Elixir"].["Local Gui"]
+Lighting.Potions.["Grow Potion"].LocalScript
+Lighting.Potions.["Grow Potion"].MouseIcon
+Lighting.Potions.["Shrink Potion"].LocalScript
+Lighting.Potions.["Shrink Potion"].MouseIcon
+Lighting.Potions.["Fire Potion"].LocalScript
+Lighting.Potions.["Ninja Potion"].["Local Gui"]
+Lighting.Potions.["Ninja Potion"].LocalNinjaScript
+Lighting.Potions.["Gravity Disruptor"].MouseIcon
+Lighting.Potions.["Slateskin Potion"].LocalScript
+Lighting.Potions.["Wizard Potion"].["Local Gui"]
+Lighting.Potions.["Wizard Potion"].AnimateScript
+Lighting.Potions.["Frost Potion"].["Local Gui"]
+Lighting.Potions.["Black Belt Potion"].["Local Gui"]
+Lighting.Potions.["Black Belt Potion"].LocalPotionScript
+Players.hdhjjlawe.PlayerGui.QuickShop.MainFrame.LocalScript
+Players.hdhjjlawe.PlayerGui.ScreenGui.LocalScript
+Players.hdhjjlawe.PlayerGui.Gamepass.LocalScript
+Players.hdhjjlawe.PlayerGui.WheelButton.RightFrame.LocalScript
+Players.hdhjjlawe.PlayerGui.Notifications.NotificationHandler.test
+Players.hdhjjlawe.PlayerGui.Cash.LocalScript
+Players.hdhjjlawe.PlayerGui.Cash.MainFrame.LocalScript
+Players.hdhjjlawe.PlayerGui.TycoonSelection.TycoonSelectionClient
+Players.hdhjjlawe.PlayerGui.FriendInvite.InviteClient
+Players.hdhjjlawe.Backpack.Wand.ToolScript
+Players.hdhjjlawe.Backpack.Wand.MouseIcon
